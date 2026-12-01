@@ -1,11 +1,12 @@
 /* Danh sach gift code Where Winds Meet - con han
  * Nguon: https://codes.yar.gg (danh sach do cong dong cap nhat)
- * Chup luc: 2026-11-30
+ * Chup luc: 2026-12-02
  */
 window.WWM_CODES = {
-  updated: '2026-11-30',
+  updated: '2026-12-02',
   source: { name: 'codes.yar.gg', url: 'https://codes.yar.gg/' },
   codes: [
+    { code: "ANN68DAEPAP", date: "12/01" },
     { code: "ANN3J8NKYXD", date: "11/29" },
     { code: "ANNKNQ7XCAT", date: "11/28" },
     { code: "ANNYPNPMA6T", date: "11/28" },
