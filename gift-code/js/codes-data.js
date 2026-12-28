@@ -1,11 +1,37 @@
 /* Danh sach gift code Where Winds Meet - con han
  * Nguon: https://codes.yar.gg (danh sach do cong dong cap nhat)
- * Chup luc: 2026-12-27
+ * Chup luc: 2026-12-28
  */
 window.WWM_CODES = {
-  updated: '2026-12-27',
+  updated: '2026-12-28',
   source: { name: 'codes.yar.gg', url: 'https://codes.yar.gg/' },
   codes: [
+    { code: "KQKJ3K3MHN", date: "12/28" },
+    { code: "JKJPH4JKMT", date: "12/28" },
+    { code: "MP6JKJEE6E", date: "12/28" },
+    { code: "KEAWY74YDN", date: "12/28" },
+    { code: "PXPF4JRHHW", date: "12/28" },
+    { code: "MTYF636WRH", date: "12/28" },
+    { code: "FF4RQEQFYH", date: "12/28" },
+    { code: "HSETF4NMF6", date: "12/28" },
+    { code: "WTQHKPDXWC", date: "12/28" },
+    { code: "QCAXEP36AT", date: "12/28" },
+    { code: "PXK6HWXFDY", date: "12/28" },
+    { code: "TQM44YTHA8", date: "12/28" },
+    { code: "MXETEYX4JD", date: "12/28" },
+    { code: "FE6WQ3F7FH", date: "12/28" },
+    { code: "DXQ7HA36K6", date: "12/28" },
+    { code: "MAMFX37F63", date: "12/28" },
+    { code: "FKPHKY3FKQ", date: "12/28" },
+    { code: "FJD8NFJE7E", date: "12/28" },
+    { code: "QNX3R3A4T6", date: "12/28" },
+    { code: "MYXQEXFPY7", date: "12/28" },
+    { code: "DYWFCXFKCX", date: "12/28" },
+    { code: "JMF8RH3XAW", date: "12/28" },
+    { code: "AD83CH447F", date: "12/28" },
+    { code: "EQ48QF8HWQ", date: "12/28" },
+    { code: "FNNMQ44X6C", date: "12/28" },
+    { code: "ATHWYQ4FYA", date: "12/28" },
     { code: "XQWTWX7M7W", date: "12/27" },
     { code: "MW8RXFNHNH", date: "12/27" },
     { code: "SSFMJTK7MK", date: "12/27" },
